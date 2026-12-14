@@ -1015,10 +1015,10 @@ section.recent-posts {
     color: var(--text-link);
 }
 
-/* 좁은 화면에서는 설명을 생략하고 썸네일을 줄인다 (줄 목록과 카드 모두) */
+/* 좁은 화면에서는 줄 목록의 설명을 생략하고 썸네일을 줄인다.
+   카드의 설명은 좁은 화면에서도 보인다(넓은 화면과 같이 네 줄까지). 전에는 카드의 설명도 여기서 숨겼다. */
 @media (max-width: 767px) {
-    .post-row-desc,
-    .listrecent .card-text {
+    .post-row-desc {
         display: none;
     }
 
