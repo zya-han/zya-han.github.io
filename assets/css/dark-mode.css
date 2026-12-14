@@ -674,6 +674,14 @@
   filter: brightness(1) contrast(1);
 }
 
+/* 장면 전환 장식(_includes/ornament.html)은 검은 한 색의 그림이어서 어두운 바탕에서는 보이지 않는다.
+   다크 모드에서는 밝게 뒤집는다. invert(.825)는 검정을 #d2d2d2로 바꾸고, 이것은 다크 모드의 본문 글자와 대비가 같은 밝기다.
+   위의 두 규칙(본문의 그림을 어둡게 하는 것, 마우스를 올리면 그것을 푸는 것)을 이 그림에서 덮어쓰므로 그 둘보다 뒤에 둔다. */
+[data-theme="dark"] .article-post img[src$="/ornaments/leaf-flower-divider.png"],
+[data-theme="dark"] .article-post img[src$="/ornaments/leaf-flower-divider.png"]:hover {
+  filter: invert(.825);
+}
+
 /* ============================================
    25. 다크 모드 토글 버튼
    ============================================ */
