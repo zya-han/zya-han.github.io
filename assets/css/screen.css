@@ -546,10 +546,36 @@ th, tr, td {
     font-size: 0.9rem;
 }
 
+/* 잠금 글의 배지. 제목 끝의 "[🔒 무료 미리보기]"를 목록에서는 이 배지로 보여 준다 (_includes/lock-badge.html) */
+.lock-badge {
+    display: inline-block;
+    margin-left: 0.4rem;
+    padding: 0.05rem 0.5rem;
+    border: 1px solid var(--border-medium);
+    border-radius: 999px;
+    color: var(--text-secondary);
+    font-family: "42dot Sans", sans-serif;
+    font-size: 0.72rem;
+    font-weight: 400;
+    line-height: 1.5;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+/* 연재 목록에서 제목 아래에 붙는 뜻 한 줄 (_includes/category-gloss.html, _data/glosses.yml) */
+.category-posts .category-post-gloss {
+    display: block;
+    margin: 0.1rem 0 0.7rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
 .category-post-date {
     margin-left: 0.5rem;
     opacity: 0.8;
     font-size: 0.8rem;
+    white-space: nowrap;   /* 날짜가 줄 사이에서 끊기지 않게 */
 }
 
 /* 태그 색인 (/tags) */
@@ -647,6 +673,12 @@ th, tr, td {
     -webkit-box-orient: vertical;
 }
 
+/* 관련 포스트 카드의 잠금 배지. 제목은 한 줄에서 잘리므로 배지는 제목 아래에 따로 둔다 */
+.related-post-content .lock-badge {
+    align-self: flex-start;
+    margin: -0.2rem 0 0.5rem;
+}
+
 h4.related-post-subtitle {
     font-size: 0.9rem;
     margin-bottom: 0.5rem;
@@ -714,6 +746,23 @@ pre {
     min-height: 300px;
 }
 
+/* 키보드로 초점이 옮겨 갈 때 고정 헤더에 가리지 않게 한다.
+   Shift+Tab으로 거슬러 올라가면 화면이 위로 움직이면서 헤더가 다시 나타난다.
+   이 여백이 없으면 초점을 받은 요소가 화면 맨 위, 곧 헤더 아래에 놓인다.
+   헤더와 검색 결과 창은 .site-content 밖에 있어서 이 규칙이 닿지 않는다. */
+.site-content a,
+.site-content button,
+.site-content input,
+.site-content select,
+.site-content textarea,
+.site-content summary,
+.site-content video,
+.site-content audio,
+.site-content iframe,
+.site-content [tabindex] {
+    scroll-margin-top: 80px;
+}
+
 .site-content {
     min-height: 60vh;
     padding-top: 1.5rem;
@@ -742,6 +791,512 @@ section.recent-posts {
     display: inline-block;
     padding-bottom: 20px;
     margin-bottom: -1px;
+}
+
+/* 목록 전환 (홈의 "포스트 | 소설") */
+.section-title-with-switch {
+    position: relative;
+}
+
+.list-switch {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    gap: 0.3rem;
+    font-family: "42dot Sans", sans-serif;
+    font-size: 0.9rem;
+}
+
+.list-switch-item {
+    padding: 0.2rem 0.8rem;
+    border: 1px solid var(--border-medium);
+    border-radius: 999px;
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+
+.list-switch-item:hover {
+    color: var(--text-link);
+    border-color: var(--text-link);
+}
+
+.list-switch-item.active,
+.list-switch-item.active:hover {
+    color: var(--bg-primary);
+    background: var(--text-heading);
+    border-color: var(--text-heading);
+}
+
+/* 아주 좁은 화면(359px 이하)에서는 버튼의 안쪽 여백과 버튼 사이를 줄인다.
+   버튼이 셋이면 폭 320px에서 머리 글자("모든 포스트", "주제별 분류")와 겹치기 때문이다. 글자 크기는 그대로다. */
+@media (max-width: 359px) {
+    .list-switch {
+        gap: 0.2rem;
+    }
+
+    .list-switch-item {
+        padding: 0.2rem 0.5rem;
+    }
+}
+
+/* 목록 화면의 사이드바. 데스크톱(992px 이상)에서만 쓴다. */
+.list-sidebar {
+    display: none;
+}
+
+@media (min-width: 992px) {
+    .main-with-sidebar {
+        display: grid;
+        grid-template-columns: 230px minmax(0, 1fr);
+        column-gap: 2.5rem;
+        border-top: 1px solid var(--border-light);
+        padding-top: 1.5rem;
+    }
+
+    .list-sidebar {
+        display: block;
+        border-right: 1px solid var(--border-light);
+        padding-right: 1.25rem;
+        font-family: "42dot Sans", sans-serif;
+    }
+
+    /* 스크롤을 따라온다. 창이 낮아 사이드바가 다 들어가지 않으면 사이드바 안에서 따로 스크롤한다 */
+    .list-sidebar-inner {
+        position: sticky;
+        top: 84px;
+        max-height: calc(100vh - 100px);
+        overflow-y: auto;
+        scrollbar-width: thin;
+    }
+
+    /* 맨 아래 묶음의 아래쪽 여백은 필요 없다. 두면 낮은 창에서 그만큼 일찍 스크롤이 생긴다 */
+    .list-sidebar-group:last-child ul {
+        margin-bottom: 0;
+    }
+
+    .list-sidebar h2 {
+        font-size: 1.15rem;
+        font-weight: 700;
+        margin: 0 0 0.6rem;
+    }
+
+    .list-sidebar h2 a {
+        color: var(--text-heading);
+    }
+
+    /* 아래에 목록이 없는 머리(주제별 분류)는 다음 묶음과 간격을 둔다 */
+    .list-sidebar h2:last-child {
+        margin-bottom: 1.75rem;
+    }
+
+    .list-sidebar ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 1.75rem;
+    }
+
+    .list-sidebar li {
+        margin: 0.35rem 0;
+        font-size: 0.95rem;
+        line-height: 1.4;
+    }
+
+    .list-sidebar li a {
+        color: var(--text-primary);
+    }
+
+    .list-sidebar a:hover,
+    .list-sidebar a[aria-current="page"] {
+        color: var(--text-link);
+    }
+
+    .list-sidebar .count {
+        margin-left: 0.2rem;
+        color: var(--text-secondary);
+        font-size: 0.8rem;
+    }
+
+    /* 사이드바가 같은 일을 하므로 데스크톱에서는 숨긴다 */
+    .has-sidebar .list-switch,
+    .has-sidebar .jumbotron.fortags {
+        display: none;
+    }
+
+    /* 본문 단이 좁아지므로 카드는 2열로 놓는다 */
+    .has-sidebar .listrecent > .col-lg-4 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+/* 목록 줄 (홈의 "대표 포스트", "인기 포스트") */
+.post-rows {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+    font-family: "42dot Sans", sans-serif;
+}
+
+.post-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.1rem;
+}
+
+.post-row-thumb {
+    flex: 0 0 auto;
+}
+
+.post-row-thumb img {
+    display: block;
+    width: 132px;
+    height: 88px;
+    max-width: none;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.post-row-text {
+    min-width: 0;
+}
+
+.post-row-title {
+    color: var(--text-heading);
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.4;
+}
+
+.post-row-title:hover {
+    color: var(--text-link);
+}
+
+.post-row-subtitle {
+    font-weight: 400;
+    font-size: 0.95rem;
+}
+
+.post-row-desc {
+    margin: 0.3rem 0 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.55;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* 날짜와 댓글 수. 좁은 화면에서도 보인다 */
+.post-row-meta {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0.3rem 0 0;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.post-row-date:not(:last-child)::after {
+    content: "·";
+    margin: 0 0.45em;
+}
+
+.post-row-comments {
+    color: inherit;
+}
+
+.post-row-comments:hover {
+    color: var(--text-link);
+}
+
+/* 좁은 화면에서는 설명을 생략하고 썸네일을 줄인다 (줄 목록과 카드 모두) */
+@media (max-width: 767px) {
+    .post-row-desc,
+    .listrecent .card-text {
+        display: none;
+    }
+
+    .post-row-thumb img {
+        width: 96px;
+        height: 64px;
+    }
+
+    /* 좁은 화면에서는 인기 포스트를 생략한다 */
+    .popular-posts {
+        display: none;
+    }
+}
+
+/* 작품 안에서의 이동 (소설 글 아래쪽의 목차, 이전 글, 다음 글) */
+.work-nav-head {
+    margin: 0 0 0.5rem;
+    font-family: "42dot Sans", sans-serif;
+    font-size: 0.9rem;
+}
+
+.work-nav-head a {
+    color: var(--text-link);
+}
+
+.work-nav-head a:hover {
+    color: var(--text-link-hover);
+}
+
+.work-nav-end {
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+/* 묶음(이어 쓴 글)의 글 목록 (자료 글 아래쪽, 이전/다음 위) */
+.thread-nav {
+    margin: 0 0 1.5rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    font-family: "42dot Sans", sans-serif;
+    font-size: 0.95rem;
+}
+
+.thread-nav-head {
+    margin: 0 0 0.4rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.thread-nav ol {
+    margin: 0;
+    padding-left: 1.4rem;
+}
+
+.thread-nav li {
+    margin: 0.2rem 0;
+    line-height: 1.5;
+}
+
+.thread-nav a {
+    color: var(--text-link);
+}
+
+.thread-nav a:hover {
+    color: var(--text-link-hover);
+}
+
+.thread-nav-current {
+    font-weight: 700;
+}
+
+.thread-nav-here {
+    margin-left: 0.4rem;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+/* 주제별 분류 (/topics/) */
+.topic-jump {
+    margin: 0 0 2.5rem;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+}
+
+/* 바로가기: 대분류 이름이 한 줄, 그 아래에 소분류가 화면 폭만큼 이어진다 */
+.topic-jump-group {
+    margin: 0.9rem 0 0.2rem;
+    font-weight: 700;
+}
+
+.topic-jump-group:first-child {
+    margin-top: 0;
+}
+
+.category-posts .topic-jump-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 1.1rem;
+    margin: 0;
+}
+
+.category-posts .topic-jump-items li {
+    margin: 0;
+}
+
+.topic-index h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 2.5rem 0 0.4rem;
+    scroll-margin-top: 80px;   /* 고정 헤더에 가리지 않게 */
+}
+
+.topic-index h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 1.5rem 0 0.25rem;
+}
+
+.topic-index .count {
+    font-weight: 400;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.topic-intro {
+    margin: 0 0 0.5rem;
+    color: var(--text-secondary);
+}
+
+.topic-index h4.topic-also-title {
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: var(--text-secondary);
+}
+
+.topic-also {
+    font-size: 0.95rem;
+}
+
+/* 통념 검증 (/claims/) */
+.claim-lead {
+    margin: 0 0 1.5rem;
+    color: var(--text-secondary);
+}
+
+.claim-index .topic-jump {
+    margin-bottom: 0;
+}
+
+.claim-index h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 2.5rem 0 0.8rem;
+    scroll-margin-top: 80px;   /* 고정 헤더에 가리지 않게 */
+}
+
+.claim-index .count {
+    font-weight: 400;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* 통념 하나가 한 줄이다. 좁은 화면에서는 통념, 판정, 근거, 글을 위에서 아래로 쌓는다 */
+.claim-row {
+    padding: 1.1rem 0 1rem;
+    border-top: 1px solid var(--border-light);
+    scroll-margin-top: 80px;
+}
+
+.claim-index h4.claim-text {
+    margin: 0 0 0.6rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.claim-verdict {
+    margin: 0 0 0.3rem;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.claim-reason {
+    margin: 0 0 0.5rem;
+    line-height: 1.7;
+}
+
+/* "통념", "판정" 꼬리표 */
+.claim-label {
+    display: inline-block;
+    margin-right: 0.5rem;
+    padding: 0.05rem 0.45rem;
+    border-radius: 3px;
+    background: var(--bg-tag);
+    color: var(--text-secondary);
+    font-size: 0.72rem;
+    font-weight: 400;
+    line-height: 1.5;
+    vertical-align: 0.1em;
+}
+
+.category-posts .claim-posts {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.category-posts .claim-posts li {
+    margin: 0.15rem 0;
+}
+
+/* 근거 문장과 구별되도록 글 제목은 링크색으로 적는다 */
+.category-posts .claim-posts a {
+    color: var(--text-link);
+}
+
+.category-posts .claim-posts a:hover {
+    color: var(--text-link-hover);
+}
+
+/* 넓은 화면에서는 왼쪽에 통념, 오른쪽에 판정과 근거를 놓는다 */
+@media (min-width: 768px) {
+    .claim-row {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        column-gap: 2rem;
+    }
+}
+
+/* 소설 목록 (/fiction/) */
+.fiction-index h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 2.5rem 0 0.5rem;
+    scroll-margin-top: 80px;   /* 고정 헤더에 가리지 않게 */
+}
+
+.fiction-index h3:first-child {
+    margin-top: 0;
+}
+
+.fiction-index h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 1.5rem 0 0.25rem;
+}
+
+.fiction-index .count {
+    font-weight: 400;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.fiction-work-description {
+    color: var(--text-secondary);
+}
+
+/* 작품마다 대표 이미지가 든 카드 (분류 페이지의 .category-card 모양을 그대로 쓴다) */
+.fiction-work-card {
+    margin: 2.5rem 0 1rem;
+    scroll-margin-top: 80px;   /* 고정 헤더에 가리지 않게 */
+}
+
+.fiction-work-card:first-child {
+    margin-top: 0;
+}
+
+.fiction-index .fiction-work-card h3 {
+    margin: 0 0 0.5rem;
+}
+
+.fiction-work-card .category-card-text p {
+    margin-top: 0.6rem;
+}
+
+.category-posts a.fiction-start {
+    color: var(--text-link);
+    font-weight: 700;
 }
 
 /* .article-post ol, */
@@ -1047,16 +1602,103 @@ span.post-read-more a:hover {
     font-weight: 300;
 }
 
+/* 글 머리의 분류 표식 (_includes/post-marks.html). 종류는 꼬리표, 연재는 글자 링크로 구별한다 */
+.post-marks {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.6rem;
+    margin: 0 0 0.6rem;
+    font-family: "42dot Sans", sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.post-mark-kind,
+.post-mark-kind:hover {
+    padding: 0.05rem 0.5rem;
+    border-radius: 3px;
+    background: var(--bg-tag);
+    color: var(--text-secondary);
+}
+
+.post-mark-kind:hover {
+    background: var(--bg-tag-hover);
+}
+
 .mainheading h1.posttitle {
     font-weight: 700;
     font-size: 2rem;
     margin-bottom: 1rem;
 }
 
+/* 잠금 글 자신의 큰 제목에 붙는 배지. 제목과의 사이는 템플릿의 공백 한 칸이 띄운다 */
+.mainheading h1.posttitle .lock-badge {
+    margin-left: 0;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.85rem;
+}
+
 .mainheading h2.post-subtitle {
     font-size: 1.4rem;
     font-weight: 500;
     margin-bottom: 1rem;
+}
+
+/* 글 머리의 통념과 판정 상자 (_includes/claim-box.html). "통념", "판정" 꼬리표는 통념 검증 화면의 .claim-label을 함께 쓴다 */
+.claim-box {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1.2rem 0.8rem;
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    background: var(--bg-blockquote);
+    line-height: 1.7;
+}
+
+.claim-box-claim {
+    margin: 0;
+}
+
+.claim-box-verdict {
+    margin: 0.5rem 0 0;
+    font-weight: 700;
+}
+
+.claim-box-reason {
+    margin: 0.2rem 0 0;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.claim-box-more {
+    margin: 0.5rem 0 0;
+    font-size: 0.85rem;
+    text-align: right;
+}
+
+/* 글 머리의 이어지는 글 안내 (_includes/thread-note.html). 통념 상자보다 가볍게, 왼쪽 선 하나로 구별한다 */
+.thread-note {
+    margin: 0 0 1.5rem;
+    padding: 0.1rem 0 0.1rem 1rem;
+    border-left: 3px solid var(--border-medium);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.thread-note-head {
+    margin: 0;
+}
+
+.thread-note ul {
+    margin: 0.2rem 0 0;
+    padding-left: 1.2rem;
+}
+
+.thread-note time {
+    margin-left: 0.4rem;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    white-space: nowrap;
 }
 
 .footer {
@@ -1076,7 +1718,15 @@ span.post-read-more a:hover {
 }
 
 /* 본문 폰트 설정 변경 */
+/* 본문 안의 앵커로 건너뛸 때 고정 헤더에 가리지 않게 한다.
+   각주에서 본문으로 돌아오는 자리, 각주, 목차가 가리키는 머리가 해당한다.
+   헤더의 높이는 넓은 창에서 58px, 좁은 화면에서 50px이다 */
+.article-post [id] {
+    scroll-margin-top: 80px;
+}
+
 .article-post {
+    overflow-wrap: break-word;   /* 긴 주소처럼 띄어쓰기 없는 글자열이 좁은 화면 밖으로 나가지 않게 줄을 바꾼다 */
     font-size: 1.1rem;
     line-height: 2;
     color: var(--text-primary);

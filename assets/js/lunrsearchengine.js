@@ -84,6 +84,10 @@ var documents = [
         
     
         
+    
+        
+    
+        
             {
                 "id": 4,
                 "url": "https://zyahan.blog/privacy-policy",
@@ -92,18 +96,6 @@ var documents = [
                 "body": "본 블로그는 방문자 여러분의 개인정보를 소중히 여기며, 관련 법령을 준수합니다. 아래는 개인정보 수집 및 이용에 관한 안내입니다. 1. 수집하는 정보: 본 블로그는 다음과 같은 정보를 수집할 수 있습니다.  방문 기록(접속 일시, 방문한 페이지 등) 기기 정보(브라우저 종류, 운영체제 등) 인구통계 정보(성별, 연령대, 관심사 등)※ Google Analytics를 통한 익명 수집2. 수집 목적: 수집한 정보는 다음 목적으로만 사용됩니다.  블로그 방문자 통계 분석 콘텐츠 품질 개선 및 맞춤형 콘텐츠 제공 사이트 운영 및 서비스 개선3. 정보 보관 기간: 수집된 정보는 분석 목적을 위해 일정 기간 동안 보관되며, 필요 시 즉시 삭제할 수 있습니다. Google Analytics에 저장된 데이터는 Google의 정책에 따릅니다. 4. 제3자 제공: 본 블로그는 수집된 정보를 제3자에게 판매하거나 제공하지 않습니다. 단, Google Analytics 서비스를 통한 익명 데이터 처리는 예외적으로 적용됩니다. 5. 사용자의 선택권: 방문자는 다음 방법으로 데이터 수집을 차단하거나 설정을 변경할 수 있습니다.  Google 광고 설정 페이지에서 데이터 수집 거부 브라우저 쿠키 설정 변경을 통한 데이터 차단6. 기타 안내: 본 블로그는 Google Signals를 활성화하여 방문자의 성별, 연령대, 관심사 등 인구통계 정보를 참고하고 있습니다. 이 데이터는 개인 식별이 불가능한 형태로만 수집·활용됩니다. 7. 문의: 개인정보 보호와 관련하여 궁금하신 점이 있다면메일이나 댓글을 통해 문의해 주세요. 최종 업데이트: 2025년 4월 28일 ",
                 "tags": ""
             }, 
-        
-    
-        
-    
-        
-    
-        
-    
-        
-    
-        
-    
         
     
         
@@ -2770,6 +2762,39 @@ var documents = [
                 "subtitle": "",
                 "body": "조조가 지은 〈단가행〉을 중고한어 재구음으로 낭독했습니다. 朗读了曹操所作的《短歌行》中古汉语拟音版本。 Recited A Song of the Short Life by Cao Cao in reconstructed Middle Chinese pronunciation.   브라우저가 동영상을 지원하지 않습니다. ",
                 "tags": "曹操 短歌行 中古汉语"
+            }, 
+        
+    
+        
+            {
+                "id": 240,
+                "url": "https://zyahan.blog/en/jijirulvling-original-meaning/",
+                "title": "Jíjí Rúlǜlìng: The Original Meaning of Rúlǜlìng",
+                "subtitle": "Did East Asian Ghosts Submit to Human Authority from the Beginning?",
+                "body": "The phrase “jíjí rúlǜlìng” (急急如律令), used in incantations to expel ghosts, literally translates to “handle this urgently according to the statutes and ordinances. ” The portion meaning “according to the statutes and ordinances”—rúlǜlìng (如律令)—was originally a formulaic phrase used to close official documents during the Western Han dynasty. For this reason, in East Asia with its strong bureaucratic tradition, there’s a common interpretation that ghosts are vulnerable to governmental authority. This interpretation seems plausible given that numerous stories—from the Yuan dynasty play Gan Tian Dong Zhi Dou E Yuan (《感天動地竇娥冤》, The Injustice to Dou E) to the Joseon era tale Janghwa Hongryeon Jeon (《장화홍련전》, The Story of Janghwa and Hongryeon)—feature female ghosts who were wrongfully killed appealing their grievances to human officials. However, when we examine Han dynasty examples of rúlǜlìng being used as incantations to control ghosts, it appears this was not originally intended to invoke human governmental authority to ward off malevolent spirits. This can be seen in gaozhi tablets (告知策, notification documents), stone-inscribed maidi quan (買地券, land purchase contracts), and zhenmu wen (鎭墓文, tomb-quelling texts) discovered in multiple Han tombs. The phrase rúlǜlìng repeatedly appears at the end of these land purchase contracts and tomb-quelling texts. To understand the context in which rúlǜlìng was used here, let’s first briefly examine what these three types of documents mean (Hong Seunghyeon 2022:98):  Gaozhi tablets: Notification documents sent to underworld officials and deities when the deceased passes from this world to the next.  Maidi quan: Certificates proving contracts made between the deceased and other dead.  Zhenmu wen: Soul-pacifying texts (zhenhun wen, 鎭魂文) that appease the deceased’s spirit, protect the living from malevolent ghosts, and suppress suspicious energies around the tomb. These three types of documents all share the characteristic of being addressed to underworld officials or deities (Hong Seunghyeon 2022:103). Indeed, many gaozhi tablets explicitly name underworld assistants (dixiacheng, 地下丞)—underworld counterparts to prefectural governors and county magistrates—as recipients. The recipients of maidi quan rose even higher in rank to dixia erqianshi (地下二千石, underworld two-thousand-shi officials, equivalent to prefectural governors). Zhenmu wen mention corvée labor and taxes that the deceased must pay in the underworld. Notably absent are officials from the world of the living. Given this context, we can surmise that the lǜlìng (statutes and ordinances) in rúlǜlìng found in maidi quan and zhenmu wen buried in tombs refer not to the laws of the living world but to those of the underworld. Of course, Han people likely believed that the content of laws in the living and dead worlds didn’t differ much. However, the authorities to which the dead and ghosts were subject appear to have been underworld officials, not officials of the living world. Zhenmu wen in particular express fear of “the dead dragging the living to the underworld” (Hong Seunghyeon 2022:135). Han people thus wished to thoroughly separate the realms of the dead and the living, and would likely have been frightened if the dead were managed by offices of the living world. That said, stories like Dou E Yuan and Janghwa Hongryeon Jeon, where ghosts appeal their grievances to human officials, can also be found in the Hou Hanshu (《後漢書》, Book of the Later Han), which chronicles the Later Han dynasty. However, officials in the Hou Hanshu only set out to vanquish ghosts and other anomalies (yiwu, 異物) when they “entered the realm of human awareness by causing harm” (Jeong Jihyeon 2016:156). Unlike the medieval Dou E Yuan and similar works, they responded using methods specialized for dealing with anomalies, actively employing magic alongside the governing principles and laws of the human world (Jeong Jihyeon 2016:153). It seems difficult to control ordinary anomalies through the authority of human laws alone. In conclusion, based on Han dynasty underworld documents and the contents recorded in the Hou Hanshu, it seems more appropriate to interpret the lǜlìng in jíjí rúlǜlìng as laws governing the spirit world rather than governmental authority of the human world. It would be interesting to investigate how this changed after the Han dynasty. Given that the Soushen Ji (《搜神記》, In Search of the Supernatural), compiled during the Eastern Jin period, was initially regarded as a history book of the ghost world and dealt with underworld bureaucratic systems and corvée labor much like the Han dynasty, if changes occurred, they likely began in earnest after the Northern and Southern Dynasties period. References:  Jeong Jihyeon. (2016). A Study on Supernatural Narratives in the Histories of the Two Han Dynasties. PhD dissertation, Department of Chinese Language and Literature, Seoul National University.  Hong Seunghyeon. (2022). The Social History of Stone Inscriptions: Ancient Chinese Desires and Their Records. Hyean Publishing. ",
+                "tags": "jijirulvling ghosts occult gaozhi tablets land purchase contracts tomb-quelling texts Hou Hanshu"
+            }, 
+        
+    
+        
+            {
+                "id": 241,
+                "url": "https://zyahan.blog/en/thumbs-up-in-traditional-china/",
+                "title": "👍 Did the Thumbs-Up Gesture Exist in Traditional China?",
+                "subtitle": "",
+                "body": "In modern Korean culture, people often say “ddabong!” while raising their thumb to praise someone in casual situations. This article traces the origins of the thumbs-up gesture in East Asian classical literature. 0. The Etymology of “Ddabong” and Some Questions: First, the origin of the word “ddabong” (따봉) itself is clear. “Ddabong” comes from the Portuguese phrase “Está bom!” meaning “That’s good!”, or more precisely its colloquial contraction “Tá bom!” The Portuguese connection stems from Brazil. Last century, a television commercial for Brazilian orange juice became hugely popular in South Korea, and the phrase “Tá bom!” from the ad became embedded in Korean and is still used today. The origin of the thumbs-up gesture itself also seems clear at first glance. It’s commonly believed that in ancient Roman arenas, spectators raised their thumbs to spare a gladiator’s life and lowered them to condemn him to death. However, this has now been proven false. According to a 2017 TIME article, raising the thumb actually meant killing the gladiator. The Oxford English Dictionary traces the etymology of “thumbs-up” to Arthur Guy Empey’s 1917 book Over the Top. Empey, an American who served in the British Army during World War I, recorded that British soldiers used the thumbs-up gesture to indicate that “everything is fine with me. ” But was this really the world’s first instance? Moreover, while “thumbs-up” shares a positive connotation with Korean “ddabong,” there’s a semantic difference: “thumbs-up” indicates that one’s own situation is fine, while “ddabong” is used to praise someone else. Therefore, Western—particularly Anglo-American—explanations alone cannot fully account for the meaning of the thumbs-up gesture in East Asian culture. 1. The Thumbs-Up Gesture in 19th-Century Chinese Fiction: To trace the origins of the thumbs-up gesture in East Asia, I searched the Chinese Text Project (CTP). I initially searched for classical Chinese terms for “thumb”: 巨指 (jùzhǐ, “giant finger”) and 大指 (dàzhǐ, “big finger”), as well as the later expression 大拇指 (dàmuzhǐ, “big thumb-finger”), but found no descriptions of the thumbs-up gesture in the formally curated texts on CTP. I then expanded my search to include texts in the CTP wiki section and finally found something. After reading through sentences mentioning thumbs one by one, I discovered that the thumbs-up gesture appears primarily in late Qing dynasty novels. The earliest instance appears to be in Chen Sen’s 1837 novel Pinhua Baojian (品花寶鑒, Precious Mirror of Ranking Flowers). In chapter 18 of this novel, a character raises his thumb (豎起大拇指, “erected his big thumb”) to praise someone. So the thumbs-up gesture was definitely in use in China by the mid-19th century. Can we trace it back even further? It’s notable that 18th-century novels The Scholars (Rulin Waishi) and Dream of the Red Chamber (Honglou Meng) contain no descriptions of this gesture. Of course, the absence of the gesture in these two novels doesn’t prove it didn’t exist at the time. However, both works are voluminous with rich descriptions, so if the practice of raising one’s thumb to praise someone had been common, it likely would have appeared at least once. Therefore, it seems difficult to argue that the thumbs-up gesture existed as a custom before the 18th century. 2. Jubai (巨擘): Mencius’s Thumb Metaphor: We’ve established that the thumbs-up gesture appears in Chinese novels in the 19th century, during the late Qing dynasty. However, the linguistic practice of comparing an outstanding person to a thumb can be traced back much earlier. Another term for thumb is 巨擘 (jubai, literally “giant thumb”). In the “Teng Wen Gong II” chapter of Mencius, Mencius says, “Among the scholars of Qi, Chen Zhongzi should be called the jubai. ” In other words, the metaphor of comparing the most outstanding person to a thumb can be traced all the way back to the Warring States period (4th century BCE). However, the word jubai never became widespread. Searching the formally curated texts on CTP yields only the instance from Mencius. To find more obscure texts, I turned to Scripta Sinica, where I found that Li Xinchuan (李心傳, 1167–1243), a Song dynasty scholar, used the phrase “the jubai among historians” (史家之巨擘) in his work Jianyan Yilai Chaoye Zaji (建炎以來朝野雜記, Miscellaneous Records of Court and Country Since the Jianyan Era). This is the earliest usage after Mencius. 3. Conclusion: To summarize: before the Anglo-American “thumbs-up,” China had a thumbs-up gesture for praising others in the 19th century during the late Qing dynasty. Whether this gesture existed even earlier is difficult to confirm, but the linguistic practice of comparing outstanding individuals to thumbs dates back to the 4th century BCE. While it’s hard to confirm whether this usage continued consistently, it can be found sporadically in texts from at least the 12th century onward. ",
+                "tags": "thumbs-up ddabong jubai Pinhua Baojian Mencius historical linguistics"
+            }, 
+        
+    
+        
+            {
+                "id": 242,
+                "url": "https://zyahan.blog/en/who-owned-the-bronze-dildo/",
+                "title": "Who Owned the Bronze Dildo?",
+                "subtitle": "",
+                "body": "This post is a revised and expanded version of an article written in 2018. The Dildo’s Owner: King Liu Fei of Jiangdu: While searching online for “Emperor Wu of Han,” I came across a story about a bronze phallus discovered in the emperor’s tomb. My first reaction was, “Of course it was Liu Che!”After laughing for a while, I traced the story’s source and found something strange about the claim that it came from “the tombs of Emperor Wu of Han and Liu Bei in Jiangsu Province, China. ”Emperor Wu (Liu Che) of the Western Han dynasty couldn’t possibly be buried alongside Liu Bei of the Three Kingdoms period, nor could their tombs—which should be in Chang’an and Chengdu respectively—be excavated in Jiangsu Province. After searching in English and following link after link until I finally reached a Chinese article, I discovered that the bronze dildo was actually a burial object excavated in 2011 from a Han tomb at Mount Dayun in Xuyi County, Jiangsu Province, and the tomb’s occupant was Liu Fei (劉非), the first King of Jiangdu and son of Emperor Jing (Liu Qi). Not Liu Che himself, but I cheered again—after all, he was Liu Che’s older brother! What kind of person was Liu Fei, buried alongside this bronze dildo?Liu Fei was a robust and valiant figure. When the Rebellion of the Seven States of Wu and Chu broke out in the third year of Emperor Jing’s reign, the fifteen-year-old imperial prince Liu Fei volunteered for military service, received a general’s seal, and participated in the attack on Wu. After the rebellion was suppressed, Emperor Jing renamed Wu’s former territory the Kingdom of Jiangdu and enfeoffed it to Liu Fei. This combative nature persisted into middle age—Liu Fei even volunteered for service when his younger brother Liu Che ascended to the throne as emperor and went to war against the Xiongnu. The Liu Fei depicted in the Shiji and Hanshu loved to display his strength and gathered heroes from all directions. According to the Xijing Zaji, he was so athletic that he could leap over a seven-chi (161cm) folding screen. So he could certainly handle a bronze dildo. Perhaps burying the dildo in the tomb wasn’t Liu Fei’s own wish. Liu Fei’s son Liu Jian was an immoral and dissolute character. While still crown prince, he had already kidnapped a woman intended to become his father’s concubine and even murdered her father. Before Liu Fei’s funeral was even held after his death, Liu Jian summoned ten of his father’s favorite concubines and had sex with them. It was after this that he placed the dildo in his father’s tomb. Epilogue: The Aftermath of the Kingdom of Jiangdu: Liu Jian’s wickedness only intensified after he inherited the throne. He enjoyed deliberately capsizing boats to watch people drown, and abused his concubines in various ways (especially sexually), causing the deaths of as many as thirty-five women. Yet he received no punishment for these acts alone. Liu Jian was only impeached by ministers and forced to commit suicide after his treasonous activities were discovered—cursing the emperor, stockpiling weapons, and manufacturing an imperial seal. Meanwhile, Emperor Wu (Liu Che) made Liu Jian’s daughter, Liu Xijun, a princess and sent her to the Western Regions to marry the ruler of Wusun. This was the first instance of the Chinese empire sending an imperial woman to the Western Regions to establish peace through marriage. Princess Xijun was given only two options, neither of which she could choose for herself: live in the same country as her father Liu Jian, or leave her homeland for a country with a different language and customs, married to an elderly husband with whom she couldn’t communicate. After departing for Wusun, Princess Xijun composed a song longing for her homeland. When her husband later died and his son tried to take her as his own, Princess Xijun petitioned the emperor, hoping to return to Han. However, Liu Che commanded her: “Follow that country’s customs. I intend to attack the Xiongnu together with Wusun. ” May 25, 2018 14:04 ",
+                "tags": "dildo King of Jiangdu Liu Fei Liu Jian Princess Xijun Wusun Rebellion of Seven States Emperor Wu Shiji Hanshu"
             }
         
     
@@ -2807,15 +2832,64 @@ function extractExcerpt(text, keywords, length = 60) {
     return (start > 0 ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
 }
 
+// 검색어를 화면에 적을 때 꺾쇠와 따옴표가 태그로 읽히지 않게 한다
+function escapeHtml(text) {
+    const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+    return String(text).replace(/[&<>"']/g, ch => map[ch]);
+}
+
+// 검색어를 정규식에 넣을 때 괄호 같은 글자가 정규식 문법으로 읽히지 않게 한다
+function escapeRegExp(text) {
+    return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+// 낱말 하나를 찾는다. lunr의 검색 문법에서 뜻이 있는 글자(: ^ ~ + \)는 글자 그대로 찾게 하고,
+// 그래도 문법 오류가 나면 그 낱말은 결과가 없는 것으로 친다
+function searchWord(word) {
+    const literal = word.replace(/[\\:^~+]/g, '\\$&');
+    try {
+        return idx.search(`*${literal}*`).map(result => result.ref);
+    } catch (e) {
+        return [];
+    }
+}
+
 // 하이라이팅 함수
 function highlightSearchTerms(text, terms) {
     terms.forEach(t => {
       if (t) {
-            const regex = new RegExp(`(${t})`, 'gi');
+            const regex = new RegExp(`(${escapeRegExp(t)})`, 'gi');
             text = text.replace(regex, '<mark>$1</mark>');
       }
     });
     return text;
+}
+
+// 검색 결과 창이 뜨면 초점을 창으로 옮기고, 닫으면 검색하던 자리로 돌려보낸다.
+// 초점이 입력창에 남아 있으면 키보드로는 화면의 링크를 모두 지나야 결과에 닿는다.
+var searchReturnFocus = null;
+
+function focusSearchResults() {
+    var box = document.getElementById('lunrsearchresults');
+    var modal = document.getElementById('resultsmodal');
+    if (!box || !modal) return;
+    var active = document.activeElement;
+    if (active && active !== document.body && !box.contains(active)) {
+        searchReturnFocus = active;
+    } else if (!searchReturnFocus) {
+        // 단추를 눌러도 초점이 가지 않는 브라우저에서는 보이는 검색창으로 돌아간다
+        var inputs = document.querySelectorAll('form.bd-search input');
+        for (var i = 0; i < inputs.length; i++) {
+            if (inputs[i].offsetParent !== null) { searchReturnFocus = inputs[i]; break; }
+        }
+    }
+    modal.focus({ preventScroll: true });
+}
+
+function leaveSearchResults() {
+    var back = searchReturnFocus;
+    searchReturnFocus = null;
+    if (back && document.contains(back) && back.offsetParent !== null) back.focus({ preventScroll: true });
 }
 
 function lunr_search(term) {
@@ -2823,11 +2897,11 @@ function lunr_search(term) {
     $("body").addClass("modal-open");
     
     document.getElementById('lunrsearchresults').innerHTML = `
-    <div id="resultsmodal" class="modal fade show d-block" tabindex="-1" role="dialog" aria-labelledby="resultsmodal">
+    <div id="resultsmodal" class="modal fade show d-block" tabindex="-1" role="dialog" aria-labelledby="modtit">
         <div class="modal-dialog shadow-lg" role="document">
         <div class="modal-content">
             <div class="modal-header" id="modtit">
-            <h5 class='modal-title'>Search results for '${term}'</h5>
+            <h5 class='modal-title'>Search results for '${escapeHtml(term)}'</h5>
             <button type="button" class="close" id="btnx" data-dismiss="modal" aria-label="Close">&times;</button>
             </div>
             <div class="modal-body"><ul class="mb-0"></ul></div>
@@ -2837,6 +2911,8 @@ function lunr_search(term) {
         </div>
         </div>
     </div>`;
+
+    focusSearchResults();
 
     term = term.trim(); // 앞뒤 공백 제거
 
@@ -2862,9 +2938,7 @@ function lunr_search(term) {
         let terms = term.trim().toLowerCase().split(/\s+/); // 배열로 저장
 
         // 각 키워드에 *를 붙여서 개별 검색
-        let partialResults = terms.map(word => {
-            return idx.search(`*${word}*`).map(result => result.ref);
-        });
+        let partialResults = terms.map(word => searchWord(word));
 
         // 모든 검색 결과의 교집합 구하기
         let resultRefs = partialResults.reduce((acc, curr) =>
@@ -2886,7 +2960,7 @@ function lunr_search(term) {
             title.style.textAlign = "left";
             title.style.flex = "1";
             title.style.margin = "0";
-            title.innerHTML = `'<span style="color:#00ab6b">${terms.join(" ")}</span>' 검색 결과 총 ${results.length}건`;
+            title.innerHTML = `'<span style="color:#00ab6b">${escapeHtml(terms.join(" "))}</span>' 검색 결과 총 ${results.length}건`;
             
             // 닫기 버튼
             const closeBtn = document.createElement("button");
@@ -2957,7 +3031,7 @@ function lunr_search(term) {
         // 검색 결과 없음
             document.getElementById('modtit').innerHTML = `
                 <h2 style="text-align: left; flex: 1; margin: 0;">
-                    '<span style="color:#00ab6b">${terms.join(" ")}</span>' 검색 결과 없음 😢
+                    '<span style="color:#00ab6b">${escapeHtml(terms.join(" "))}</span>' 검색 결과 없음 😢
                 </h2>
                 <button type="button" class="close" id="btnx" data-dismiss="modal" aria-label="Close">&times;</button>
             `;
@@ -2970,6 +3044,7 @@ $(function () {
     $("#lunrsearchresults").on('click', '#btnx', function () {
     $('#lunrsearchresults').hide(5);
     $("body").removeClass("modal-open");
+    leaveSearchResults();
     });
 });
 
@@ -2981,5 +3056,6 @@ document.addEventListener("keydown", function(event) {
             modal.style.display = "none";
             document.body.classList.remove("modal-open");
         }
+        leaveSearchResults();   // 다른 스크립트가 창을 먼저 닫았더라도 초점은 돌려보낸다
     }
 });

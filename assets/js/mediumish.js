@@ -84,8 +84,29 @@ jQuery(document).ready(function($){
         ) {
           e.preventDefault(); // 기본 점프 막고
           smoothScrollToHash(this.hash); // 안전하게 점프
+          focusJumpTarget(this.hash); // 초점도 건너뛴 자리로 옮긴다
         }
       });
+
+      // 건너뛴 자리로 초점을 옮긴다. 그래야 다음 Tab이 그 자리에서 이어진다.
+      // 제목이나 각주처럼 초점을 받지 못하는 요소에는 tabindex를 잠깐 붙였다가, 초점이 떠날 때 뗀다.
+      function focusJumpTarget(rawHash) {
+        if (!rawHash) return;
+        const decoded = decodeURIComponent(rawHash.slice(1));
+        const target = document.getElementById(decoded) || document.getElementsByName(decoded)[0];
+        if (!target) return;
+        target.focus({ preventScroll: true });
+        if (document.activeElement === target || target.hasAttribute('tabindex')) return;
+        target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+        if (document.activeElement !== target) {
+          target.removeAttribute('tabindex');
+          return;
+        }
+        $(target).one('blur', function () {
+          target.removeAttribute('tabindex');
+        });
+      }
 
       function smoothScrollToHash(rawHash) {
         if (!rawHash) return;
