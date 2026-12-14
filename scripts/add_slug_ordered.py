@@ -13,6 +13,7 @@ from collections import OrderedDict
 # 모든 포스트 디렉토리
 POSTS_DIRS = [
     "_posts",
+    "_fiction",
     "_zh_posts",
     "_en_posts",  # 필요시 추가
 ]

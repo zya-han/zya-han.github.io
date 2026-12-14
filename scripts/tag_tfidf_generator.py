@@ -7,7 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 import frontmatter
 
-POSTS_DIR = "_posts"
+POSTS_DIRS = ["_posts", "_fiction"]
 OUTPUT_YML = "_data/tag_tfidf.yml"
 MAX_RELATED = 3
 
@@ -31,7 +31,7 @@ tag_document_freq = defaultdict(int)
 all_tags = []
 
 # 서브디렉토리를 포함하도록 recursive하게 파일 탐색
-md_files = list(Path(POSTS_DIR).rglob("*.md"))
+md_files = [p for d in POSTS_DIRS for p in Path(d).rglob("*.md")]
 
 for filepath in md_files:
     post_data = frontmatter.load(filepath)

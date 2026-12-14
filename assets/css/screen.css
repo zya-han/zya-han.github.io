@@ -23,8 +23,8 @@ License: https://www.wowthemes.net/freebies-license/
   --text-secondary: rgba(0, 0, 0, .66);
   --text-muted: rgba(0, 0, 0, .5);
   --text-heading: #333;
-  --text-link: #00ab6b;
-  --text-link-hover: #038252;
+  --text-link: #038252;        /* 흰 배경 대비 4.86:1 (기존 #00ab6b는 2.98:1) */
+  --text-link-hover: #025c3b;
   --text-blockquote: rgba(0, 0, 0, .88);
   --text-cite: rgba(0, 0, 0, .66);
 
@@ -351,22 +351,14 @@ html[data-theme="dark"] #remark42 {
 }
 
 
-/* postbox 제목 */
-.post-title:lang(ko) {
-  display: -webkit-box;
-  -webkit-line-clamp: 1;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  text-overflow: ellipsis; /* 말줄임표 추가 */
-}
+/* postbox 제목: 줄 수 제한 없이 끝까지 표시한다 (기존 1줄 제한 삭제) */
 
-/* postbox 부제목 */
-.post-subtitle:lang(ko) {
+/* postbox 부제목: 카드 안에서만 최대 3줄. 글 페이지의 부제(h2.post-subtitle)는 제한하지 않음 */
+.card-subtitle .post-subtitle:lang(ko) {
   display: -webkit-box;
-  -webkit-line-clamp: 1;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  text-overflow: ellipsis; /* 말줄임표 추가 */
 }
 
 .post-subtitle {
@@ -558,6 +550,32 @@ th, tr, td {
     margin-left: 0.5rem;
     opacity: 0.8;
     font-size: 0.8rem;
+}
+
+/* 태그 색인 (/tags) */
+.tag-index h2 {
+    font-size: 1.15rem;
+    margin: 2rem 0 0.5rem;
+    scroll-margin-top: 80px;   /* 고정 헤더에 가리지 않게 */
+}
+
+.tag-index h2 .count {
+    font-weight: 400;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.tag-index-summary {
+    color: var(--text-secondary);
+}
+
+.tag-index-singles li {
+    scroll-margin-top: 80px;
+}
+
+.tag-index-single {
+    margin-right: 0.6rem;
+    opacity: 0.8;
 }
 
 .related-posts {

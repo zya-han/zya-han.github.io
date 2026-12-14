@@ -31,7 +31,7 @@ GA4_PROPERTY_ID = os.environ.get("GA4_PROPERTY_ID", "482435885")
 DAYS_AGO = int(os.environ.get("DAYS_AGO", "7"))
 TOP_N = int(os.environ.get("TOP_N", "10"))
 
-POSTS_DIRS = ["_posts", "_zh_posts", "_en_posts"]
+POSTS_DIRS = ["_posts", "_fiction", "_zh_posts", "_en_posts"]
 OUTPUT_FILE = "_data/popular.yml"
 
 EXCLUDE_PATHS = {
