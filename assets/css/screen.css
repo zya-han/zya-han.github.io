@@ -51,7 +51,10 @@ License: https://www.wowthemes.net/freebies-license/
 
 @media screen and (min-width:1500px) {
     html { font-size:18px; } /* Increase the font size on higher resolutions */
-    .container {max-width:80%;}
+    /* 넓은 창에서도 페이지의 폭은 1200px까지다. 폭 1500px인 창에서 보이는 화면이 그보다 넓은 창에서도 그대로 유지된다.
+       전에는 창의 80%여서 창을 따라 끝없이 넓어졌고, 카드의 사진이 아래쪽에서 잘리고 본문의 줄이 길어졌다.
+       80%를 남겨 둔 것은 글 페이지처럼 컨테이너가 겹쳐 있는 곳의 안쪽 컨테이너 때문이다. 안쪽은 전처럼 바깥의 80%다. */
+    .container {max-width:min(80%, 1200px);}
 
 }
 
