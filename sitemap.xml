@@ -965,10 +965,10 @@
 <loc>https://zyahan.blog/admin-comments</loc>
 </url>
 <url>
-<loc>https://zyahan.blog/zh/categories</loc>
+<loc>https://zyahan.blog/en/categories</loc>
 </url>
 <url>
-<loc>https://zyahan.blog/en/categories</loc>
+<loc>https://zyahan.blog/zh/categories</loc>
 </url>
 <url>
 <loc>https://zyahan.blog/categories</loc>
@@ -998,10 +998,10 @@
 <loc>https://zyahan.blog/fiction/</loc>
 </url>
 <url>
-<loc>https://zyahan.blog/zh/category/</loc>
+<loc>https://zyahan.blog/en/category/</loc>
 </url>
 <url>
-<loc>https://zyahan.blog/en/category/</loc>
+<loc>https://zyahan.blog/zh/category/</loc>
 </url>
 <url>
 <loc>https://zyahan.blog/posts/</loc>
@@ -1010,10 +1010,10 @@
 <loc>https://zyahan.blog/privacy-policy</loc>
 </url>
 <url>
-<loc>https://zyahan.blog/zh/tags</loc>
+<loc>https://zyahan.blog/en/tags</loc>
 </url>
 <url>
-<loc>https://zyahan.blog/en/tags</loc>
+<loc>https://zyahan.blog/zh/tags</loc>
 </url>
 <url>
 <loc>https://zyahan.blog/tags</loc>
@@ -1073,6 +1073,9 @@
 <loc>https://zyahan.blog/page17/</loc>
 </url>
 <url>
+<loc>https://zyahan.blog/en/</loc>
+</url>
+<url>
 <loc>https://zyahan.blog/zh/</loc>
 </url>
 <url>
@@ -1080,8 +1083,5 @@
 </url>
 <url>
 <loc>https://zyahan.blog/zh/page3/</loc>
-</url>
-<url>
-<loc>https://zyahan.blog/en/</loc>
 </url>
 </urlset>
